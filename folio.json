@@ -1,19 +1,19 @@
 {
-    "version": "0.8.54",
+    "version": "0.8.55",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/christophberger-ailab/foolscap-folio/releases/download/v0.8.54/folio_v0.8.54_windows_amd64.zip",
+            "url": "https://github.com/christophberger-ailab/foolscap-folio/releases/download/v0.8.55/folio_v0.8.55_windows_amd64.zip",
             "bin": [
                 "folio.exe"
             ],
-            "hash": "e8459e4524d8e890fa233eef9aea0c44cd45025d0d4216cbf8546c4249d97775"
+            "hash": "5dfb8378a66949d90610b85480bcff6ef41beebb93ae45bacc19c6ef7025eb65"
         },
         "arm64": {
-            "url": "https://github.com/christophberger-ailab/foolscap-folio/releases/download/v0.8.54/folio_v0.8.54_windows_arm64.zip",
+            "url": "https://github.com/christophberger-ailab/foolscap-folio/releases/download/v0.8.55/folio_v0.8.55_windows_arm64.zip",
             "bin": [
                 "folio.exe"
             ],
-            "hash": "c579e58148f724a568eec51d56252a7b0145f2e6e695ac8bd316cb49d83af403"
+            "hash": "287d44f8fba4e54e29e2730957a14898c73ccb9e7489eeec5712277f1bf64393"
         }
     },
     "homepage": "https://github.com/christophberger-ailab/foolscap-folio",
